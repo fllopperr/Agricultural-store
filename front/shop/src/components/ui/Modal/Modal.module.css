@@ -1,0 +1,49 @@
+.overlay {
+	position: absolute;
+	z-index: 100;
+	left: 650px;
+}
+
+.window {
+	position: relative;
+	width: 548px;
+	height: 236px;
+	border-radius: 10px;
+	background-color: var(--green);
+	color: #ffffff;
+	padding: 1px 0 32px 32px;
+}
+
+.title {
+	width: 424px;
+	height: 44px;
+	font-size: 40px;
+	font-weight: var(--sub-title);
+}
+
+.info {
+	width: 424px;
+	height: 104px;
+	line-height: 100% !important;
+	font-size: 20px;
+	font-weight: var(--sub-title);
+}
+
+.close {
+	border: none;
+	background-color: transparent;
+}
+
+.close img {
+	position: absolute;
+	filter: invert(100%) brightness(200%);
+	width: 44px;
+	height: auto;
+	top: 40px;
+	right: 40px;
+	transition: 0.3s ease;
+}
+
+.close img:focus {
+	transform: scale(0.98);
+}

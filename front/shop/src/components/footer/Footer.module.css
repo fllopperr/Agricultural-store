@@ -1,0 +1,104 @@
+.footer {
+	width: 100%;
+	max-width: 1440px;
+	padding: 0 40px 80px 40px;
+	gap: 40px;
+}
+
+.footer__title {
+	color: var(--text-black);
+	font-size: 64px;
+	font-weight: var(--title);
+	text-align: left;
+}
+
+.footer__sectionTop {
+	display: flex;
+	gap: 32px;
+	max-width: 1360px;
+	width: 100%;
+	height: 150px;
+	margin-bottom: 32px;
+}
+
+.footer__sectionBottom {
+	display: flex;
+	gap: 32px;
+	max-width: 1360px;
+	width: 100%;
+	height: 194px;
+	margin-bottom: 32px;
+}
+
+.footer__sectionPhone {
+	width: 780px;
+	background-color: var(--light-grey);
+	border-radius: 10px;
+	padding: 10px 0 0 32px;
+}
+
+.footer__sectionPhone p {
+	font-size: 40px;
+	font-weight: var(--subtitle);
+	line-height: 110%;
+	color: var(--text-black);
+	margin: 0;
+}
+
+.footer__sectionSocial {
+	width: 548px;
+	background-color: var(--light-grey);
+	border-radius: 10px;
+	padding: 10px 0 0 32px;
+}
+
+.footer__sectionSocial p {
+	font-size: 40px;
+	font-weight: var(--subtitle);
+	line-height: 110%;
+	color: var(--text-black);
+	margin: 0;
+}
+
+.footer__sectionSocial ul {
+	display: flex;
+	padding: 0;
+	gap: 20px;
+}
+
+.footer__sectionAddress {
+	width: 780px;
+	background-color: var(--light-grey);
+	border-radius: 10px;
+	padding: 10px 0 0 32px;
+}
+
+.footer__sectionAddress p {
+	font-size: 40px;
+	font-weight: var(--subtitle);
+	line-height: 110%;
+	color: var(--text-black);
+	margin: 0;
+}
+
+.footer__sectionWorkingHours {
+	width: 548px;
+	background-color: var(--light-grey);
+	border-radius: 10px;
+	padding: 10px 0 0 32px;
+}
+
+.footer__sectionWorkingHours p {
+	font-size: 40px;
+	font-weight: var(--subtitle);
+	line-height: 110%;
+	color: var(--text-black);
+	margin: 0;
+}
+
+.footer__subtitle {
+	font-size: 20px;
+	font-weight: var(--text);
+	line-height: 130%;
+	color: var(--text-grey);
+}

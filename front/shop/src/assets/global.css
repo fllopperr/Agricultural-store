@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap');
+
+:root {
+	--dark-green: #0b710b;
+	--green: #339933;
+	--black: #282828;
+	--light-grey: #f1f3f4;
+	--border: #282828;
+	--grey-divider: #dddddd;
+	--text-black: #282828;
+	--text-grey: #8b8b8b;
+	--title: 700;
+	--sub-title: 600;
+	--text: 500;
+}
+
+html,
+body {
+	font-family: 'Montserrat', sans-serif;
+	display: flex;
+	justify-content: center;
+	height: 100%;
+	margin: 0;
+	padding: 0;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+	background: none;
+	font-size: inherit;
+}
+
+a:hover {
+	text-decoration: none;
+}
+
+li {
+	list-style: none;
+}
+
+.wrapper {
+	max-width: 1440px;
+	width: 100%;
+}
+
+.discountIcon {
+	position: absolute;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	width: 68px;
+	height: 34px;
+	gap: 10px;
+	padding: 0 5px 0 0;
+	background-color: var(--green);
+	border-radius: 5px;
+	color: #ffffff;
+	margin: -24rem 0 0 14rem;
+}
+
+body.modal-open {
+	overflow: hidden;
+}
+
+body.modal-open #root {
+	filter: blur(4px) brightness(0.7);
+	pointer-events: none; /* Блокируем клики по фону */
+}
+
+/* Чтобы модалка НЕ блюрилась */
+body.modal-open .modal {
+	filter: none !important;
+	pointer-events: auto;
+	margin-top: 270px;
+}

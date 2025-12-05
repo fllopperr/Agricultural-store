@@ -1,0 +1,56 @@
+.header {
+	display: flex;
+	position: relative;
+	justify-content: space-between;
+	height: 128px;
+	border-bottom: 1px solid var(--grey-divider);
+}
+
+.header__logo {
+	width: 70px;
+	height: 70px;
+	margin: 30px 0 0 40px;
+}
+
+.header__basket {
+	cursor: pointer;
+	width: 48px;
+	height: 48px;
+	margin: 41px 40px 0 0;
+	transition: 0.5s all, transform 0.3s ease;
+}
+
+.header__basket:active {
+	transform: scale(0.92);
+}
+
+.nav ul {
+	display: flex;
+	flex-direction: row;
+	gap: 32px;
+	width: 518px;
+	height: 26px;
+	margin: 54px 0 0 0;
+}
+
+.nav__link {
+	font-size: 20px;
+	font-weight: var(--text);
+}
+
+.quantity {
+	position: absolute;
+	top: 40px;
+	right: 60px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 26px;
+	height: 26px;
+	background-color: var(--green);
+	color: #ffffff;
+	border-radius: 100%;
+	padding: 3px 3px;
+	font-size: 12px;
+	font-weight: var(--sub-title);
+}

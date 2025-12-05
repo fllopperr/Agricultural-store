@@ -1,0 +1,122 @@
+.productsPage__title {
+	font-weight: var(--title);
+	font-size: 64px;
+	line-height: 110%;
+	color: var(--text-black);
+	margin: 80px 0 40px 40px;
+}
+
+.productsPage__list {
+	display: flex;
+	flex-wrap: wrap;
+	width: 100%;
+	max-width: 1360px;
+	gap: 29px;
+	margin-bottom: 100px;
+}
+
+.productsPage__list__item {
+	position: relative;
+	cursor: pointer;
+	height: 422px;
+	border: 1px solid var(--grey-divider);
+	border-radius: 15px;
+	transition: all 0.5s;
+}
+
+.productsPage__list__item:hover {
+	transform: translateY(10px);
+}
+
+.productsPage__list__item p {
+	width: 252px;
+	height: 26px;
+	text-align: left;
+	line-height: 130%;
+	font-weight: var(--text);
+	color: var(--text-black);
+	margin: 20px 32px 32px 32px;
+}
+
+.productsPage__list__item img {
+	width: 316px;
+	height: 284px;
+	display: block;
+	object-fit: cover;
+	border-radius: 15px 15px 0 0;
+	border-bottom: 1px solid var(--grey-divider);
+}
+
+.price {
+	color: var(--text-black);
+	width: 103px;
+	height: 44px;
+	font-size: 40px;
+	font-weight: var(--sub-title);
+	line-height: 110%;
+	margin: 0 16px 0 32px;
+}
+.price__old {
+	color: var(--text-grey);
+	width: 60px;
+	height: 26px;
+	font-size: 20px;
+	font-weight: var(--text);
+	line-height: 130%;
+	text-decoration: line-through;
+}
+
+.productsPage__list__item .cart__btn {
+	position: absolute;
+	width: 284px;
+	height: 58px;
+	border-radius: 5px;
+	border: none;
+	padding: 16px 32px;
+	gap: 10px;
+	background-color: var(--green);
+	color: #ffffff;
+	bottom: 9.5rem;
+	left: 1rem;
+	opacity: 0;
+	transform: translateY(20px);
+	transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.cart__btn {
+	transition: transform 0.1s ease, opacity 0.3s ease;
+	transform: translateY(20px) scale(1);
+	font-size: 20px;
+	font-weight: var(--sub-title);
+}
+
+.productsPage__list__item:hover .cart__btn {
+	opacity: 1;
+	transform: translateY(0) scale(1);
+}
+
+.cart__btn:active {
+	transform: translateY(0) scale(0.92) !important;
+}
+
+.cart__btn:hover {
+	background-color: var(--black);
+	color: #ffffff;
+}
+
+.discountIcon {
+	position: absolute;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	width: 68px;
+	height: 34px;
+	gap: 10px;
+	padding: 0 5px 0 0;
+	background-color: var(--green);
+	border-radius: 5px;
+	color: #ffffff;
+	top: 20px;
+	right: 20px;
+}

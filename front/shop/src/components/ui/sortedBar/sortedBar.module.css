@@ -1,0 +1,97 @@
+.sortedBar {
+	display: flex;
+	align-items: center;
+	width: 980px;
+	height: 36px;
+	gap: 40px;
+	margin: 40px 0 40px 40px;
+}
+
+.sortedBar__price {
+	display: flex;
+	align-items: center;
+	width: 309px;
+	height: 38px;
+	gap: 16px;
+}
+
+.sortedBar__price p {
+	font-weight: var(--sub-title);
+	font-size: 20px;
+	line-height: 130%;
+	color: var(--text-black);
+}
+
+.sortedBar__price input {
+	box-sizing: border-box;
+	width: 116px;
+	height: 36px;
+	gap: 10px;
+	padding: 8px 16px;
+	border: 1px solid var(--grey-divider);
+	border-radius: 10px;
+}
+
+.sortedBar input[type='number'] {
+	-moz-appearance: textfield; /* Firefox */
+}
+
+.sortedBar input[type='number']::-webkit-inner-spin-button,
+.sortedBar input[type='number']::-webkit-outer-spin-button {
+	-webkit-appearance: none; /* Safari и Chrome */
+	margin: 0;
+}
+
+.sortedBar__discount {
+	display: flex;
+	align-items: center;
+	box-sizing: border-box;
+	width: 234px;
+	height: 38px;
+	gap: 16px;
+}
+
+.sortedBar__discount p {
+	font-weight: var(--sub-title);
+	font-size: 19px;
+	line-height: 130%;
+	color: var(--text-black);
+}
+
+.sortedBar__discount input {
+	width: 30px;
+	height: 30px;
+	border: 1px solid var(--grey-divider);
+	opacity: 0.5;
+}
+
+.sortedBar__discount input:checked {
+	opacity: 1;
+}
+
+.sortedBar__sorted {
+	display: flex;
+	align-items: center;
+	width: 285px;
+	height: 38px;
+	gap: 16px;
+}
+
+.sortedBar__sorted p {
+	font-weight: var(--sub-title);
+	font-size: 20px;
+	line-height: 130%;
+	color: var(--text-black);
+}
+
+.sortedBar__sorted select {
+	width: 200px;
+	height: 36px;
+	border: 1px solid var(--grey-divider);
+	gap: 8px;
+	padding: 8px 16px;
+	background-color: transparent;
+	border-radius: 10px;
+	font-weight: var(--text);
+	font-size: 15px;
+}
